@@ -1,16 +1,23 @@
 ---
-title: 'Kames: Games That Notice How Kids Play'
+title: "Customizing My Kids' Education, One Small Project at a Time"
 date: 2026-12-27
 permalink: /posts/2026/12/games-that-learn-how-kids-play/
 tags:
   - education
+  - parenting
   - games
   - kids
   - adaptive-learning
-excerpt: "Kames is an iPad app of short games that teach math, mechanics and reading. Each game watches for the mistakes a child keeps making, quietly changes a couple of questions to help, and tells the parent what it noticed and whether it made a difference."
+excerpt: "Parents can now shape part of their kids' education with small one-off projects, and get advice from really skilled AI agents along the way. I think that makes for better parenting. Kames, the iPad app I've been building for my kids, is my example."
 ---
 
-Kames is an iPad app of short games I've been building for my kids. It started as a way to practise times tables and has grown to more than 30 games across math, puzzles, reading and handwriting. The part I find most interesting isn't any single game. It's that each game watches **how** a child plays, changes itself a little to help, and then honestly reports whether that change made a difference.
+As a parent, I can now customize part of my kids' education myself. If one of them needs practice with something, I can try a small one-off project made for exactly that. And when I'm not sure how to help, I can get advice from really skilled AI agents. I think the two together allow for better parenting, and that matters more to me than any app I end up with.
+
+**The project can fit the child.** A textbook or a store-bought app is made for many children at once. A one-off project only has to work for the kids in front of you. It can start with the one thing they're working on, change as they change, and be dropped if it doesn't help.
+
+**The advice can fit the child too.** General parenting advice is about children in general. An agent can look at what one child actually did, such as which questions they got wrong and what they tried next, and suggest what might help. The parent still decides what to do with it.
+
+My own example is Kames, an iPad app of short games I've been building for my kids. It started as a way to practise times tables and has grown to more than 30 games across math, puzzles, reading and handwriting. Each game watches **how** a child plays, changes itself a little to help, and then honestly reports to the parent whether that change made a difference. The rest of this post is about how that works, and where the advice comes in.
 
 ## Short games where the learning is the game
 
@@ -67,11 +74,13 @@ Parents use a companion website. For each child it shows what they've played, wh
 - **Noticed** shows each case: what the game saw, what it changed, and what happened after, always in plain counts ("2 of 6 gates since"), never percentages. It never says a change "worked", only that a mistake became "less often", and it reminds parents that a mistake that has just been frequent often fades by itself.
 - **Games** explains every game: how it's played, why it's useful, what makes each level harder, and a check a parent can do away from the iPad, like "Share 14 grapes between 3 people. How many each, and how many left?"
 
-A parent can turn adapting off for any game. There's also a **Copy for an AI** button that turns a child's cases and answers into text for a second opinion from an AI assistant, with no name, picture or ID in it. Nothing is sent anywhere until a parent pastes it.
+A parent can turn adapting off for any game. For advice, there's a **Copy for an AI** button that turns a child's cases and answers into text for a second opinion from an AI assistant, with no name, picture or ID in it. Nothing is sent anywhere until a parent pastes it.
 
 ## What's next
 
 Some of what's on the roadmap, starting with the two I'm most excited about.
+
+**Asking an AI for advice, directly from the parent site.** Today a parent can copy a child's play into an AI assistant by hand. The next step is to add the ability for parents to do it for themselves, straight from the site, if they want more input and advice. It only happens when a parent asks, and they see exactly what will be sent first, with no name, picture or ID in it.
 
 **Adapting to play style, not just mistakes.** Two children can finish the same level in very different ways. One tries random answers until something works. Another makes a small adjustment, watches, and adjusts again. A third ignores the goal entirely and explores. The games will watch for this too: how long a child pauses before acting, whether each try gets closer to the answer, when they start again or give up. Then they'll adapt:
 
@@ -80,9 +89,7 @@ Some of what's on the roadmap, starting with the two I'm most excited about.
 - **For the explorer:** turn what they keep doing into the goal. The lesson stays the same; the motivation is theirs.
 - **For the child who gets frustrated:** make the next question a little easier, and make sure the round ends in a success before the difficulty climbs again.
 
-The same honesty rules apply as for mistakes. Changes are judged only on the questions they didn't touch, parents see everything and can turn it off, and the game describes what it saw ("tried six angles far apart before the gate opened"), never a label for the child.
-
-**Asking an AI for advice, directly from the parent site.** Today a parent can copy a child's play into an AI assistant by hand. The next step is to add the ability for parents to do it for themselves, straight from the site, if they want more input and advice. It only happens when a parent asks, and they see exactly what will be sent first, with no name, picture or ID in it.
+The same honesty rules apply here as for mistakes. Changes are judged only on the questions they didn't touch, parents see everything and can turn it off, and the game describes what it saw ("tried six angles far apart before the gate opened"), never a label for the child.
 
 Also on the list:
 
@@ -92,4 +99,4 @@ Also on the list:
 - **A planning assistant** that reads a child's week and progress and suggests what to work on next, for a parent to approve.
 - **A parent's own material:** turn a worksheet into pages the child can write on in the app.
 
-This is still early. The thresholds above (3 of 10, six questions, four rounds) are educated guesses that need real play to tune. The best way to get them right is more kids playing. **If you'd like your kids to try Kames** (it runs on an iPad), [let me know](mailto:sameer@thekulkarni.com?subject=Try%20Kames). And if you're building something similar, I'd like to hear from you too.
+This is still early. The thresholds above (3 of 10, six questions, four rounds) are educated guesses that need real play to tune. The best way to get them right is more kids playing. **If you'd like your kids to try Kames** (it runs on an iPad), [let me know](mailto:sameer@thekulkarni.com?subject=Try%20Kames). And if you're trying a one-off project for your own kids, or building something similar, I'd like to hear from you too.
