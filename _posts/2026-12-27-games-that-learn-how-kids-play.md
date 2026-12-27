@@ -71,7 +71,20 @@ A parent can turn adapting off for any game. There's also a **Copy for an AI** b
 
 ## What's next
 
-Some of what's on the roadmap:
+Some of what's on the roadmap, starting with the two I'm most excited about.
+
+**Adapting to play style, not just mistakes.** Two children can finish the same level in very different ways. One tries random answers until something works. Another makes a small adjustment, watches, and adjusts again. A third ignores the goal entirely and explores. The games will watch for this too: how long a child pauses before acting, whether each try gets closer to the answer, when they start again or give up. Then they'll adapt:
+
+- **For the child trying things at random:** show what will happen before they press Go, then fade that preview out over the rounds, nudging them from guessing toward predicting without ever saying "stop guessing".
+- **For the careful adjuster:** add a second thing to think about sooner. A harder question, not just a faster one.
+- **For the explorer:** turn what they keep doing into the goal. The lesson stays the same; the motivation is theirs.
+- **For the child who gets frustrated:** make the next question a little easier, and make sure the round ends in a success before the difficulty climbs again.
+
+The same honesty rules apply as for mistakes. Changes are judged only on the questions they didn't touch, parents see everything and can turn it off, and the game describes what it saw ("tried six angles far apart before the gate opened"), never a label for the child.
+
+**Asking an AI for advice, directly from the parent site.** Today a parent can copy a child's play into an AI assistant by hand. Soon they'll be able to send it from the site if they want more input and advice. It only happens when a parent asks, they see exactly what will be sent first (with no name, picture or ID in it), and the reply is advice for the parent: it never changes the plan or the games by itself.
+
+Also on the list:
 
 - **More "how does this work?" games:** Raft Builder (cork floats, metal sinks, a raft loaded on one side tips), Light the Fort (a circuit needs a complete loop, and a metal spoon bridges a gap where a wooden stick doesn't) and Lift It (levers: a weight of 6 two steps from the middle balances a weight of 4 three steps out, because 6 × 2 = 4 × 3).
 - **Noticing in every game,** not just the newest ones.
