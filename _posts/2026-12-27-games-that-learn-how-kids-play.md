@@ -1,5 +1,5 @@
 ---
-title: 'Games That Learn How Kids Play'
+title: 'Kames: Games That Notice How Kids Play'
 date: 2026-12-27
 permalink: /posts/2026/12/games-that-learn-how-kids-play/
 tags:
@@ -7,68 +7,76 @@ tags:
   - games
   - kids
   - adaptive-learning
-excerpt: "Short games can teach kids mechanics, math and physics. The interesting part is a game that watches how a child plays and changes its own rules to fit them."
+excerpt: "Kames is an iPad app of short games that teach math, mechanics and reading. Each game watches for the mistakes a child keeps making, quietly changes a couple of questions to help, and tells the parent what it noticed and whether it made a difference."
 ---
 
-Kids already run physics experiments all day. They roll things down slides, stack blocks until they fall over, and throw a ball harder to see if it goes farther. What they rarely get is a tight loop between *what they tried* and *why it happened*. Short, focused games can close that loop. The idea I keep coming back to goes one step further: a game that watches **how** a child plays and quietly changes its own rules to fit them.
+Kames is an iPad app of short games I've been building for my kids. It started as a way to practise times tables and has grown to more than 30 games across math, puzzles, reading and handwriting. The part I find most interesting isn't any single game. It's that each game watches **how** a child plays, changes itself a little to help, and then honestly reports whether that change made a difference.
 
-## Why quick games
+## Short games where the learning is the game
 
-A good learning game for a young kid is closer to a toy than to a lesson. Each one should be:
+Every game is built around one idea and a round takes about five minutes. The math or the physics is the game itself, not a quiz with a prize at the end. A few examples:
 
-- **Short.** One idea, playable in two to five minutes. A child should be able to finish a round before their attention moves on.
-- **Hands-on.** The child changes something (an angle, a weight, a number) and immediately sees the result.
-- **Honest about the rules.** The physics and math inside the game should be real, so that what a child learns transfers to the real world.
+| Game | What the child does | What it teaches |
+|------|---------------------|-----------------|
+| **Gear Works** ⚙️ | Places gears on pegs to join a handle to a fort gate, then turns the handle | Gears that touch turn opposite ways; a 12-tooth gear turns three times for each turn of a 36-tooth one |
+| **Factory Line** 🏭 | Drags machines onto a conveyor belt to make an order, like "a flat, hard, red tile" | Order matters because materials change: squash then bake makes a tile, bake then squash cracks it |
+| **Mystery Machine** 📦 | Feeds numbers into a closed box and works out its hidden rule | Testing an idea instead of guessing, patterns, times tables |
+| **Balance Scales** ⚖️ | Works out what each shape weighs from balanced scales | Pre-algebra: solving for an unknown without symbols |
+| **Fair Shares** 🍕 | Cuts pizzas and chocolate bars into equal parts | Early fractions |
+| **Robot Path** 🤖 | Lines up arrow commands to steer a robot to a star | Sequencing and debugging, the core of programming |
+| **Orders from the Fort** 🏰 | Writes an order by hand; the iPad reads it and a soldier carries it out | Handwriting and clear instructions. A misread is the soldier's funny mistake, never a mark |
 
-## What a single game can teach
+A few rules apply to every game:
 
-A few examples of the kind of games I mean:
+- **The child makes the answer** by typing, placing, drawing or building. There are no short multiple-choice lists, so guessing doesn't pay.
+- **A wrong answer is explained,** one thing at a time, and after two misses the answer is shown so nobody gets stuck.
+- **Nothing punishes or compares.** No streaks, no losing what was earned, no leaderboards.
+- **It works offline,** and every question can be read aloud.
 
-| Game | What the child does | What they're learning |
-|------|---------------------|-----------------------|
-| **Ramp run** | Tilts a ramp to roll a ball into a bucket | Gravity, angle and speed, predicting a trajectory |
-| **Seesaw** | Places weights on a beam until it balances | Levers: weight × distance on each side must match |
-| **Gear garden** | Connects gears to make a flower spin fast or slow | Gear ratios, direction of rotation, trading speed for force |
-| **Number bridge** | Picks blocks whose values add up to fill a gap | Addition, then multiplication and fractions as the gaps change |
-| **Bounce lab** | Drops balls made of different materials | Energy, elasticity, why some things bounce and others don't |
+Behind the games is a learning plan of 55 steps across eight topics, from adding to 20 up to fractions, area and telling time, mapped to the US Common Core for Grades 1 to 4. Each day the iPad picks eight games to show, favouring the steps a child is working on, and a parent can put a step "next up" from their phone.
 
-None of these need words or a score to be fun. The reward is the ball landing in the bucket.
+## Watching how they play
 
-## The interesting part: watching how they play
+Every question is recorded: what was asked, every wrong answer in the order the child gave it, whether help was used and how long it took. That's what makes the interesting part possible.
 
-Two children can finish the same level in very different ways, and that difference tells you far more than whether they finished.
+Each game lists the **likely mistakes** a child might make at each level, and what each one might mean. In Gear Works, for example:
 
-- One child **tries random angles** on the ramp until something works.
-- Another **makes a small adjustment**, watches, and adjusts again.
-- A third **ignores the bucket entirely** and spends five minutes trying to launch the ball off the screen.
+- **The gate turned the wrong way.** The child may not have counted the gears, or left one out.
+- **The speed was wrong in the same way twice, with the same two end gears.** The child may think the gears in between change the speed. They don't: only the first and last gear do.
+- **The gate turned too slowly.** The child may think a bigger wheel turns faster.
 
-The game can observe signals like these without asking the child anything:
+In Mystery Machine, a child working backwards from an output might multiply again instead of dividing, or might find the "times 3" part of a rule and forget the "plus 1".
 
-- How long they pause before acting, and whether they pause longer after a miss
-- Whether each attempt moves closer to the goal, or jumps around at random
-- How often they retry, and when they give up
-- What they do when there's no goal at all: what they explore on their own
+## Changing the game to fit the child
 
-## Changing the rules to fit the child
+When the same mistake shows up in at least 3 of a child's last 10 questions at a level, across at least two rounds, the game **notices** it. From the next round, two questions in the middle of each round change slightly to address it:
 
-Most "adaptive" educational apps only change difficulty: faster, bigger numbers, less time. Changing the *rules* is more powerful, because it can meet each child's style of thinking.
+- For the child who isn't counting gears, the gears are **numbered as they join**: 1, 2, 3. The game still never says which way anything will turn.
+- For the child who thinks a bigger wheel turns faster, a line appears under the order: "One turn of the handle pushes 36 teeth. This wheel has 12."
+- For the child whose times answers are out by exactly one group, a **Count up** button lets them count in a number they choose (4, 8, 12…), without giving away the machine's rule.
+- For the child who settles on a rule after one test, or finds the "times 3" and forgets the "plus 1", a tip appears before the first test: "Try 0, or two numbers next to each other."
 
-- **For the random guesser:** show the path the ball *would* take before it's released, then gradually fade that preview out. The game nudges them from guessing toward predicting, without ever saying "stop guessing".
-- **For the careful adjuster:** add a second variable once they've mastered the first. Now the ramp has friction, or the ball's weight changes. They've earned a harder question, not just a faster one.
-- **For the explorer launching balls off the screen:** turn their game into the goal. Put targets far away and make distance the challenge. The physics lesson is the same; the motivation is theirs.
-- **For the child who gets frustrated:** make the next round slightly easier, and make sure it ends in a success, before the difficulty climbs again.
+A change never gives the answer away, and the child isn't told anything was noticed. To them, it's just how the game looks for two questions.
 
-The aim is to keep each child in the zone where they succeed most of the time but not every time. That's where learning happens, and it's also where a game feels most fun.
+Then the game checks whether the change helped, which is the part most "adaptive" apps skip. It only counts the **ordinary** questions, never the ones it changed, so a change can't look good just because it made questions easier. If the mistake shows up half as often or less over the next six ordinary questions, the case ends as "less often". If four rounds pass with no difference, the game stops trying that change and rests it for two weeks.
 
-## Guardrails that matter
+## What parents see
 
-Building something that adapts to children comes with responsibilities, and I'd treat these as requirements rather than nice-to-haves:
+Parents use a companion website. For each child it shows what they've played, where they get stuck and their handwriting and drawings. Two pages matter most here:
 
-- **Optimize for learning, not screen time.** The game should end when the idea has landed, not stretch itself out to keep a child playing. No streaks, no loot boxes, no endless levels.
-- **Keep the data on the device.** Play patterns are used to adapt the game for that child, and they don't need to leave the tablet.
-- **Show parents what's happening.** A simple view of what their child explored, where they got stuck and what changed in the game gives parents something to talk about at dinner.
-- **Keep the real world in the loop.** The best outcome is a child who closes the app and goes to roll a real ball down a real ramp.
+- **Noticed** shows each case: what the game saw, what it changed, and what happened after, always in plain counts ("2 of 6 gates since"), never percentages. It never says a change "worked", only that a mistake became "less often", and it reminds parents that a mistake that has just been frequent often fades by itself.
+- **Games** explains every game: how it's played, why it's useful, what makes each level harder, and a check a parent can do away from the iPad, like "Share 14 grapes between 3 people. How many each, and how many left?"
+
+A parent can turn adapting off for any game. There's also a **Copy for an AI** button that turns a child's cases and answers into text for a second opinion from an AI assistant, with no name, picture or ID in it. Nothing is sent anywhere until a parent pastes it.
 
 ## What's next
 
-I'm interested in exploring this further: a small set of short games, each built around one real idea from mechanics, math or physics, that learn how each child plays. If you're working on something similar, or want to, [I'd like to hear from you](mailto:sameer@thekulkarni.com?subject=Project%3A%20Learning%20games).
+Some of what's on the roadmap:
+
+- **More "how does this work?" games:** Raft Builder (cork floats, metal sinks, a raft loaded on one side tips), Light the Fort (a circuit needs a complete loop, and a metal spoon bridges a gap where a wooden stick doesn't) and Lift It (levers: a weight of 6 two steps from the middle balances a weight of 4 three steps out, because 6 × 2 = 4 × 3).
+- **Noticing in every game,** not just the newest ones.
+- **A check on the iPad** for the ideas a parent can't easily ask about in a sentence.
+- **A planning assistant** that reads a child's week and progress and suggests what to work on next, for a parent to approve.
+- **A parent's own material:** turn a worksheet into pages the child can write on in the app.
+
+This is still early. The thresholds above (3 of 10, six questions, four rounds) are educated guesses that need real play to tune. If you're working on something similar, or want to, [I'd like to hear from you](mailto:sameer@thekulkarni.com?subject=Project%3A%20Kames).
