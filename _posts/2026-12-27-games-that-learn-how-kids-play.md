@@ -82,7 +82,7 @@ Some of what's on the roadmap, starting with the two I'm most excited about.
 
 The same honesty rules apply as for mistakes. Changes are judged only on the questions they didn't touch, parents see everything and can turn it off, and the game describes what it saw ("tried six angles far apart before the gate opened"), never a label for the child.
 
-**Asking an AI for advice, directly from the parent site.** Today a parent can copy a child's play into an AI assistant by hand. Soon they'll be able to send it from the site if they want more input and advice. It only happens when a parent asks, they see exactly what will be sent first (with no name, picture or ID in it), and the reply is advice for the parent: it never changes the plan or the games by itself.
+**Asking an AI for advice, directly from the parent site.** Today a parent can copy a child's play into an AI assistant by hand. The next step is to add the ability for parents to do it for themselves, straight from the site, if they want more input and advice. It only happens when a parent asks, and they see exactly what will be sent first, with no name, picture or ID in it.
 
 Also on the list:
 
@@ -92,4 +92,4 @@ Also on the list:
 - **A planning assistant** that reads a child's week and progress and suggests what to work on next, for a parent to approve.
 - **A parent's own material:** turn a worksheet into pages the child can write on in the app.
 
-This is still early. The thresholds above (3 of 10, six questions, four rounds) are educated guesses that need real play to tune. If you're working on something similar, or want to, [I'd like to hear from you](mailto:sameer@thekulkarni.com?subject=Project%3A%20Kames).
+This is still early. The thresholds above (3 of 10, six questions, four rounds) are educated guesses that need real play to tune. The best way to get them right is more kids playing. **If you'd like your kids to try Kames** (it runs on an iPad), [let me know](mailto:sameer@thekulkarni.com?subject=Try%20Kames). And if you're building something similar, I'd like to hear from you too.
