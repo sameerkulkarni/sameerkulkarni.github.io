@@ -1,6 +1,7 @@
 ---
 title: "Customizing My Kids' Education, One Small Project at a Time"
 date: 2026-12-27
+date_display: "December 2026"
 permalink: /posts/2026/12/games-that-learn-how-kids-play/
 tags:
   - education
