@@ -75,13 +75,17 @@ Parents use a companion website. For each child it shows what they've played, wh
 - **Noticed** shows each case: what the game saw, what it changed, and what happened after, always in plain counts ("2 of 6 gates since"), never percentages. It never says a change "worked", only that a mistake became "less often", and it reminds parents that a mistake that has just been frequent often fades by itself.
 - **Games** explains every game: how it's played, why it's useful, what makes each level harder, and a check a parent can do away from the iPad, like "Share 14 grapes between 3 people. How many each, and how many left?"
 
-A parent can turn adapting off for any game. For advice, there's a **Copy for an AI** button that turns a child's cases and answers into text for a second opinion from an AI assistant, with no name, picture or ID in it. Nothing is sent anywhere until a parent pastes it.
+A parent can turn adapting off for any game.
+
+**Parents can also ask an AI for advice.** From the parent site, they can connect their own Claude or ChatGPT and ask it things like "What can you tell from the way they've been playing this month?" or "What is one thing I could do with each of them this week?" It answers from what the games have recorded: the skills covered, the questions and answers, what the games noticed and the plan.
+
+The parent picks which children it can read about, and can disconnect it at any time. It can only read, never change anything. It does see a child's first name, and what it reads goes to the company behind the AI, but it never gets their drawings or handwriting. It also knows only what happened on the iPad, so its advice is best treated as ideas to check with your child.
+
+For a second opinion without connecting anything, there's still a **Copy for an AI** button. It turns a child's cases and answers into text with no name, picture or ID in it, and nothing is sent anywhere until a parent pastes it.
 
 ## What's next
 
-Some of what's on the roadmap, starting with the two I'm most excited about.
-
-**Asking an AI for advice, directly from the parent site.** Today a parent can copy a child's play into an AI assistant by hand. The next step is to add the ability for parents to do it for themselves, straight from the site, if they want more input and advice. It only happens when a parent asks, and they see exactly what will be sent first, with no name, picture or ID in it.
+Some of what's on the roadmap, starting with the one I'm most excited about.
 
 **Adapting to play style, not just mistakes.** Two children can finish the same level in very different ways. One tries random answers until something works. Another makes a small adjustment, watches, and adjusts again. A third ignores the goal entirely and explores. The games will watch for this too: how long a child pauses before acting, whether each try gets closer to the answer, when they start again or give up. Then they'll adapt:
 
